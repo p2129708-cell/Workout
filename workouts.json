@@ -611,16 +611,6 @@
    "comments": "1 4.5 .50 4.3"
   },
   {
-   "id": "007wrdohmx4xlyvq",
-   "date": "2026-12-01",
-   "user": "Corrina",
-   "day": 2,
-   "exercise": "Row",
-   "weight": "45lbs",
-   "reps": "2",
-   "comments": ""
-  },
-  {
    "id": "46wifd4cmx4xh6x8",
    "date": "2026-12-01",
    "user": "Paul",
@@ -689,6 +679,46 @@
    "weight": "35",
    "reps": "10 15",
    "comments": ""
+  },
+  {
+   "id": "007wrdohmx4xlyvq",
+   "date": "2026-12-01",
+   "user": "Corrina",
+   "day": 2,
+   "exercise": "Row",
+   "weight": "45lbs",
+   "reps": "2",
+   "comments": ""
+  },
+  {
+   "id": "aw3qzkn7mx4xmh6x",
+   "date": "2026-12-01",
+   "user": "Corrina",
+   "day": 2,
+   "exercise": "Overhead Press",
+   "weight": "25lbs",
+   "reps": "2",
+   "comments": ""
+  },
+  {
+   "id": "h4u538vqmx4xp5ck",
+   "date": "2026-12-01",
+   "user": "Corrina",
+   "day": 2,
+   "exercise": "Ham Curls",
+   "weight": "35",
+   "reps": "2",
+   "comments": ""
+  },
+  {
+   "id": "03wrpvcimx4y0sem",
+   "date": "2026-12-01",
+   "user": "Corrina",
+   "day": 2,
+   "exercise": "Leg Extension",
+   "weight": "45",
+   "reps": "2",
+   "comments": "Second set 40"
   }
  ]
 }
