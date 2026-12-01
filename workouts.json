@@ -619,6 +619,76 @@
    "weight": "45lbs",
    "reps": "2",
    "comments": ""
+  },
+  {
+   "id": "46wifd4cmx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Seated Ham",
+   "weight": "75-70",
+   "reps": "10",
+   "comments": "3"
+  },
+  {
+   "id": "y7nurrh2mx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Leg Curl",
+   "weight": "80-75",
+   "reps": "10",
+   "comments": "9"
+  },
+  {
+   "id": "2e7jzj6hmx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Lat Row",
+   "weight": "100-100",
+   "reps": "10",
+   "comments": ""
+  },
+  {
+   "id": "5wr5ookmmx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Overhead Press",
+   "weight": "100-90",
+   "reps": "10",
+   "comments": ""
+  },
+  {
+   "id": "zha09xslmx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Tricep Pd",
+   "weight": "42.5-42.5",
+   "reps": "10-13",
+   "comments": ""
+  },
+  {
+   "id": "awsuo41lmx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Elliptical",
+   "weight": "1mi",
+   "reps": "5",
+   "comments": ""
+  },
+  {
+   "id": "hl9ykftmmx4xh6x8",
+   "date": "2026-12-01",
+   "user": "Paul",
+   "day": 2,
+   "exercise": "Dumbbell Dl",
+   "weight": "35",
+   "reps": "10 15",
+   "comments": ""
   }
  ]
 }
